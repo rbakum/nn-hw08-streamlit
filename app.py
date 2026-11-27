@@ -78,7 +78,7 @@ if "history" not in st.session_state:
 with st.sidebar:
     st.header("⚙️ Налаштування")
     top_k = st.slider("Скільки варіантів показати (top-k)", 1, len(CLASSES), 3)
-    threshold = st.slider("Поріг упевненості", 0.0, 1.0, 0.60, 0.05,
+    threshold = st.slider("Поріг упевненості", 0.0, 1.0, 0.75, 0.05,
                           help="Якщо найкращий варіант нижче порогу, додаток скаже, що модель не впевнена.")
     show_crop = st.checkbox("Показувати, що бачить модель", value=False,
                             help="Модель бачить квадрат 160×160, вирізаний з центру картинки.")
