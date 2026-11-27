@@ -1,0 +1,12 @@
+# віртуальне середовище та кеш Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+# секрети Streamlit
+.streamlit/secrets.toml
+# службові файли ОС / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
